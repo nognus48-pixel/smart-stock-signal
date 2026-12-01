@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:08:05.925478+00:00",
+  "generated_at": "2026-12-01T16:32:47.831297+00:00",
   "method": "closed regular-market 4h/remaining-2.5h sessions, BB(20,2)",
   "selection": "KOSPI market-cap candidates + Nasdaq-100 components, lower-break first then proximity, up to 100",
   "universe_sources": {
@@ -436,6 +436,18 @@
           "lower": 138236.422,
           "upper": 154563.578,
           "distance_pct": 7.208,
+          "bar_close": "2026-12-01T13:00:00+09:00",
+          "signal": "near_lower",
+          "risk": "시장 변동성 및 기업별 실적 불확실성; 밴드 하단 이탈 후 추가 하락 가능",
+          "currency": "KRW"
+        },
+        {
+          "name": "제일기획",
+          "symbol": "030000.KS",
+          "price": 19790.0,
+          "lower": 18431.292,
+          "upper": 20040.208,
+          "distance_pct": 7.372,
           "bar_close": "2026-12-01T13:00:00+09:00",
           "signal": "near_lower",
           "risk": "시장 변동성 및 기업별 실적 불확실성; 밴드 하단 이탈 후 추가 하락 가능",
@@ -1195,18 +1207,6 @@
           "bar_close": "2026-12-01T13:00:00+09:00",
           "signal": "near_lower",
           "risk": "금속 가격 및 원가; 밴드 하단 이탈 후 추가 하락 가능",
-          "currency": "KRW"
-        },
-        {
-          "name": "한미반도체",
-          "symbol": "042700.KS",
-          "price": 176600.0,
-          "lower": 146476.387,
-          "upper": 189013.613,
-          "distance_pct": 20.566,
-          "bar_close": "2026-12-01T13:00:00+09:00",
-          "signal": "near_lower",
-          "risk": "시장 변동성 및 기업별 실적 불확실성; 밴드 하단 이탈 후 추가 하락 가능",
           "currency": "KRW"
         }
       ],
