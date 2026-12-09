@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:38:55.913162+00:00",
+  "generated_at": "2026-12-09T11:54:36.980989+00:00",
   "method": "closed regular-market 4h/remaining-2.5h sessions, BB(20,2)",
   "selection": "KOSPI market-cap candidates + Nasdaq-100 components, lower-break first then proximity, up to 100",
   "universe_sources": {
@@ -64,18 +64,6 @@
           "lower": 128191.693,
           "upper": 143368.307,
           "distance_pct": 3.517,
-          "bar_close": "2026-12-09T13:00:00+09:00",
-          "signal": "near_lower",
-          "risk": "시장 변동성 및 기업별 실적 불확실성; 밴드 하단 이탈 후 추가 하락 가능",
-          "currency": "KRW"
-        },
-        {
-          "name": "케이뱅크",
-          "symbol": "279570.KS",
-          "price": 5170.0,
-          "lower": 4984.756,
-          "upper": 5472.244,
-          "distance_pct": 3.716,
           "bar_close": "2026-12-09T13:00:00+09:00",
           "signal": "near_lower",
           "risk": "시장 변동성 및 기업별 실적 불확실성; 밴드 하단 이탈 후 추가 하락 가능",
@@ -1204,6 +1192,18 @@
           "lower": 64615.803,
           "upper": 82399.197,
           "distance_pct": 23.809,
+          "bar_close": "2026-12-09T13:00:00+09:00",
+          "signal": "near_lower",
+          "risk": "시장 변동성 및 기업별 실적 불확실성; 밴드 하단 이탈 후 추가 하락 가능",
+          "currency": "KRW"
+        },
+        {
+          "name": "삼성증권",
+          "symbol": "016360.KS",
+          "price": 80700.0,
+          "lower": 65113.093,
+          "upper": 86036.907,
+          "distance_pct": 23.938,
           "bar_close": "2026-12-09T13:00:00+09:00",
           "signal": "near_lower",
           "risk": "시장 변동성 및 기업별 실적 불확실성; 밴드 하단 이탈 후 추가 하락 가능",
