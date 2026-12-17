@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:27:11.064022+00:00",
+  "generated_at": "2026-12-17T16:52:59.210883+00:00",
   "method": "closed regular-market 4h/remaining-2.5h sessions, BB(20,2)",
   "selection": "KOSPI market-cap candidates + Nasdaq-100 components, lower-break first then proximity, up to 100",
   "universe_sources": {
@@ -994,6 +994,18 @@
           "currency": "KRW"
         },
         {
+          "name": "현대지에프홀딩스",
+          "symbol": "005440.KS",
+          "price": 11620.0,
+          "lower": 10079.688,
+          "upper": 12758.312,
+          "distance_pct": 15.281,
+          "bar_close": "2026-12-17T13:00:00+09:00",
+          "signal": "near_lower",
+          "risk": "시장 변동성 및 기업별 실적 불확실성; 밴드 하단 이탈 후 추가 하락 가능",
+          "currency": "KRW"
+        },
+        {
           "name": "삼성화재",
           "symbol": "000810.KS",
           "price": 557000.0,
@@ -1195,18 +1207,6 @@
           "bar_close": "2026-12-17T13:00:00+09:00",
           "signal": "near_lower",
           "risk": "메모리 반도체 업황 변동; 밴드 하단 이탈 후 추가 하락 가능",
-          "currency": "KRW"
-        },
-        {
-          "name": "한올바이오파마",
-          "symbol": "009420.KS",
-          "price": 61600.0,
-          "lower": 51710.171,
-          "upper": 68819.829,
-          "distance_pct": 19.126,
-          "bar_close": "2026-12-17T13:00:00+09:00",
-          "signal": "near_lower",
-          "risk": "시장 변동성 및 기업별 실적 불확실성; 밴드 하단 이탈 후 추가 하락 가능",
           "currency": "KRW"
         }
       ],
