@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T03:27:33.416233+00:00",
+  "generated_at": "2026-12-17T06:28:00.134631+00:00",
   "method": "regular-hours 4h/2.5h session segments; BB(20,2); closed segments",
   "markets": {
     "kr": {
       "status": "wait",
-      "bar_close": "2026-12-16T13:00:00+09:00",
-      "last_price": 5056.38,
-      "lower": 4642.473,
-      "upper": 5577.29,
-      "bar_count": 53
+      "bar_close": "2026-12-17T13:00:00+09:00",
+      "last_price": 5132.48,
+      "lower": 4649.532,
+      "upper": 5581.122,
+      "bar_count": 54
     },
     "us": {
       "status": "wait",
