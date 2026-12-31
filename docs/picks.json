@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:55:07.017019+00:00",
+  "generated_at": "2026-12-31T05:50:35.759543+00:00",
   "method": "closed regular-market 4h/remaining-2.5h sessions, BB(20,2)",
   "selection": "KOSPI market-cap candidates + Nasdaq-100 components, lower-break first then proximity, up to 100",
   "universe_sources": {
